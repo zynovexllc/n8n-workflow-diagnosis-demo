@@ -16,10 +16,12 @@ ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 REPORT = "reports/acceptance.md"
 MEDIA = {
+    "docs/media/recording-before.gif": "![Before the repair: the spreadsheet refuses one save, the run is green, the enquiry is gone]({})",
+    "docs/media/recording-before.webm": "[Full recording, before the repair (WebM)]({})",
+    "docs/media/recording-after.gif": "![After the repair: the same accident, the second try works and the enquiry is saved]({})",
+    "docs/media/recording-after.webm": "[Full recording, after the repair (WebM)]({})",
     "docs/media/canvas-before.png": "![Workflow before the repair]({})",
     "docs/media/canvas-after.png": "![Workflow after the repair]({})",
-    "docs/media/recording-before.webm": "[Recording: the sheet refuses one save, before the repair]({})",
-    "docs/media/recording-after.webm": "[Recording: the same accident, after the repair]({})",
 }
 
 

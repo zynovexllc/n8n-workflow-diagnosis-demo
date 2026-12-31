@@ -74,6 +74,7 @@ jobs:
           path: |
             docs/media/*.png
             docs/media/*.webm
+            docs/media/*.gif
       - if: always()
         run: docker compose -f docker-compose.yml -f compose.demo.yml --profile capture down -v
 

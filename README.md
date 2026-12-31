@@ -73,7 +73,7 @@ docker compose run --rm acceptance
 
 That starts an empty n8n 3.7.6 and the fake Google, imports both workflows, runs 22 tests and writes
 `reports/acceptance.md` and `reports/acceptance.json`. The repaired version really waits between
-attempts, so the suite is slow rather than quick. Clean up with `docker compose down -v`.
+attempts, so the whole suite takes about 17 minutes. Clean up with `docker compose down -v`.
 
 To look at the workflows in the n8n editor and break things by hand:
 
@@ -172,7 +172,7 @@ What has not been tested:
 | `tests/` | acceptance suite, scenarios, requirements, report writer; tests of the judge and of the fake |
 | `reports/` | generated acceptance report; separate report of the runs on real Google |
 | `docs/` | diagnosis, how the fake differs from Google, media |
-| `capture/` | screenshots and recordings with Playwright |
+| `capture/` | screenshots with Playwright; captioned recordings as WebM and GIF |
 | `scripts/` | repository checks; fills the generated parts of this README |
 
 ## License
