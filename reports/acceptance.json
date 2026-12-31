@@ -1,0 +1,2331 @@
+{
+  "startedAt": "2026-12-31T07:31:44.591Z",
+  "n8n": "3.7.6",
+  "image": "n8nio/n8n:3.7.6@sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4",
+  "commit": "3771ad1827ccd0569e3bb726c9a3cbf8221ab9c8",
+  "aborted": null,
+  "finishedAt": "2026-12-31T07:49:09.309Z",
+  "finished": true,
+  "results": [
+    {
+      "group": "Baseline",
+      "scenario": "Nothing goes wrong",
+      "version": "before",
+      "start": "manual start, 12 submissions",
+      "expected": "12 rows, 12 emails (2 repeats go through twice)",
+      "actual": "after run 1: exit code 0, 12 rows, 12 emails, 0 alerts",
+      "problems": [],
+      "pass": true,
+      "seconds": 5.198,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 12,
+          "emails": 12,
+          "alerts": 0,
+          "requirement": null,
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Baseline",
+      "scenario": "Nothing goes wrong",
+      "version": "after",
+      "start": "manual start, 12 submissions",
+      "expected": "10 rows, 10 emails, every row marked, expected enquiry IDs",
+      "actual": "after run 1: exit code 0, 10 rows, 10 emails, 0 alerts",
+      "problems": [],
+      "pass": true,
+      "seconds": 85.499,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": null,
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Lost enquiries",
+      "scenario": "The sheet refuses one save (503)",
+      "version": "before",
+      "start": "manual start, 12 submissions",
+      "expected": "must BREAK: every enquiry is in the sheet and sales has an email about it; only Priya Nair is hit and the run still reports success",
+      "actual": "after run 1: exit code 0, 11 rows, 11 emails, 0 alerts, requirement BROKEN (1 without a row, 1 without an email; not in the sheet: Priya Nair; no email to sales: Priya Nair)",
+      "problems": [],
+      "pass": true,
+      "seconds": 5.197,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 11,
+          "emails": 11,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "1 without a row, 1 without an email; not in the sheet: Priya Nair; no email to sales: Priya Nair"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Lost enquiries",
+      "scenario": "The sheet refuses one save (503)",
+      "version": "after",
+      "start": "manual start, 12 submissions, then the same 12 again",
+      "expected": "must meet: every enquiry is in the sheet and sales has an email about it; one row and one email per enquiry after the first run, and still after resending",
+      "actual": "after run 1: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none); after run 2: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none)",
+      "problems": [],
+      "pass": true,
+      "seconds": 114.938,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Lost enquiries",
+      "scenario": "Gmail refuses one email (503)",
+      "version": "before",
+      "start": "manual start, 12 submissions",
+      "expected": "must BREAK: every enquiry is in the sheet and sales has an email about it; only Tom Becker is hit and the run still reports success",
+      "actual": "after run 1: exit code 0, 12 rows, 11 emails, 0 alerts, requirement BROKEN (0 without a row, 1 without an email; not in the sheet: none; no email to sales: Tom Becker)",
+      "problems": [],
+      "pass": true,
+      "seconds": 5.525,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 12,
+          "emails": 11,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "0 without a row, 1 without an email; not in the sheet: none; no email to sales: Tom Becker"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Lost enquiries",
+      "scenario": "Gmail refuses one email (503)",
+      "version": "after",
+      "start": "manual start, 12 submissions, then the same 12 again",
+      "expected": "must meet: every enquiry is in the sheet and sales has an email about it; one row and one email per enquiry after the first run, and still after resending",
+      "actual": "after run 1: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none); after run 2: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none)",
+      "problems": [],
+      "pass": true,
+      "seconds": 114.798,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Lost enquiries",
+      "scenario": "The sheet stores the row but its reply is lost",
+      "version": "before",
+      "start": "manual start, 12 submissions",
+      "expected": "must BREAK: every enquiry is in the sheet and sales has an email about it; only Priya Nair is hit and the run still reports success",
+      "actual": "after run 1: exit code 0, 12 rows, 11 emails, 0 alerts, requirement BROKEN (0 without a row, 1 without an email; not in the sheet: none; no email to sales: Priya Nair)",
+      "problems": [],
+      "pass": true,
+      "seconds": 5.307,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 12,
+          "emails": 11,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "0 without a row, 1 without an email; not in the sheet: none; no email to sales: Priya Nair"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Lost enquiries",
+      "scenario": "The sheet stores the row but its reply is lost",
+      "version": "after",
+      "start": "manual start, 12 submissions, then the same 12 again",
+      "expected": "must meet: every enquiry is in the sheet and sales has an email about it; one row and one email per enquiry after the first run, and still after resending",
+      "actual": "after run 1: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none); after run 2: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none)",
+      "problems": [],
+      "pass": true,
+      "seconds": 115.093,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Duplicates",
+      "scenario": "All 12 submissions are sent a second time",
+      "version": "before",
+      "start": "manual start, 12 submissions, then the same 12 again",
+      "expected": "must BREAK: the same enquiry is in the sheet once and sales is emailed once; 12 rows and emails, then 24",
+      "actual": "after run 1: exit code 0, 12 rows, 12 emails, 0 alerts, requirement BROKEN (2 extra rows, 2 extra emails; all enquiries present: yes); after run 2: exit code 0, 24 rows, 24 emails, 0 alerts, requirement BROKEN (14 extra rows, 14 extra emails; all enquiries present: yes)",
+      "problems": [],
+      "pass": true,
+      "seconds": 10.295,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 12,
+          "emails": 12,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "2 extra rows, 2 extra emails; all enquiries present: yes"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "reported": "exit code 0",
+          "rows": 24,
+          "emails": 24,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "14 extra rows, 14 extra emails; all enquiries present: yes"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 4,
+              "emails": 4,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 4,
+              "emails": 4,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Duplicates",
+      "scenario": "All 12 submissions are sent a second time",
+      "version": "after",
+      "start": "manual start, 12 submissions, then the same 12 again",
+      "expected": "must meet: the same enquiry is in the sheet once and sales is emailed once; 10 rows and emails after the first run, and still after resending",
+      "actual": "after run 1: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 extra rows, 0 extra emails; all enquiries present: yes); after run 2: exit code 0, 10 rows, 10 emails, 0 alerts, requirement met (0 extra rows, 0 extra emails; all enquiries present: yes)",
+      "problems": [],
+      "pass": true,
+      "seconds": 90.134,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 extra rows, 0 extra emails; all enquiries present: yes"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 10,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 extra rows, 0 extra emails; all enquiries present: yes"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Nobody knows",
+      "scenario": "Someone renames the Phone column, whole batch",
+      "version": "before",
+      "start": "manual start, 12 submissions",
+      "expected": "must BREAK: an enquiry that cannot be handled marks the run as failed and alerts a person; 0 rows, 0 emails, 0 alerts, run reports success",
+      "actual": "after run 1: exit code 0, 0 rows, 0 emails, 0 alerts, requirement BROKEN (10 not handled, 0 alerts; run reported success)",
+      "problems": [],
+      "pass": true,
+      "seconds": 4.613,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 0,
+          "emails": 0,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "10 not handled, 0 alerts; run reported success"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Known limits",
+      "scenario": "Gmail creates the draft but its reply is lost",
+      "version": "after",
+      "start": "manual start, 12 submissions, then the same 12 again",
+      "expected": "no enquiry lost, no extra row, but ONE extra email to sales with the same enquiry number, already after the first run; resending adds nothing",
+      "actual": "after run 1: exit code 0, 10 rows, 11 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none); after run 2: exit code 0, 10 rows, 11 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none)",
+      "problems": [],
+      "pass": true,
+      "seconds": 114.954,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 11,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 11,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Known limits",
+      "scenario": "Writing \"Sales emailed\" back is refused once",
+      "version": "after",
+      "start": "manual start, 12 submissions, then the same 12 again",
+      "expected": "no enquiry lost, no extra row, but ONE extra email to sales with the same enquiry number, already after the first run; resending adds nothing",
+      "actual": "after run 1: exit code 0, 10 rows, 11 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none); after run 2: exit code 0, 10 rows, 11 emails, 0 alerts, requirement met (0 without a row, 0 without an email; not in the sheet: none; no email to sales: none)",
+      "problems": [],
+      "pass": true,
+      "seconds": 115.306,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 11,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        },
+        {
+          "run": 2,
+          "reported": "exit code 0",
+          "rows": 10,
+          "emails": 11,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 without a row, 0 without an email; not in the sheet: none; no email to sales: none"
+          },
+          "enquiries": [
+            {
+              "id": "Q-ED193E6E8E",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-34D5B5A4FD",
+              "name": "Marcus Bell",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-332A7AEA78",
+              "name": "Priya Nair",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-499F520346",
+              "name": "Daniel Cho",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-E411B203D9",
+              "name": "Grace Lin",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-0DA5604E37",
+              "name": "Olivia Hart",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-D47D6D6BA5",
+              "name": "Tom Becker",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-7EA6F1D949",
+              "name": "Elena Rossi",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-42102EC3A8",
+              "name": "Sam Whitfield",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            },
+            {
+              "id": "Q-9F6F8F897B",
+              "name": "Nadia Karim",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Baseline",
+      "scenario": "One visitor sends the form",
+      "version": "before",
+      "start": "website form (webhook)",
+      "expected": "HTTP 200, 1 row, 1 email to sales, execution \"success\"",
+      "actual": "after run 1: success, 1 rows, 1 emails, 0 alerts",
+      "problems": [],
+      "pass": true,
+      "seconds": 1.041,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "success",
+          "rows": 1,
+          "emails": 1,
+          "alerts": 0,
+          "requirement": null,
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Baseline",
+      "scenario": "One visitor sends the form",
+      "version": "after",
+      "start": "website form (webhook)",
+      "expected": "HTTP 200, 1 row, 1 email to sales, execution \"success\"",
+      "actual": "after run 1: success, 1 rows, 1 emails, 0 alerts",
+      "problems": [],
+      "pass": true,
+      "seconds": 9.133,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "success",
+          "rows": 1,
+          "emails": 1,
+          "alerts": 0,
+          "requirement": null,
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Duplicates",
+      "scenario": "Double click: the same form arrives twice at the same moment",
+      "version": "before",
+      "start": "website form (webhook)",
+      "expected": "must BREAK: the same enquiry is in the sheet once and sales is emailed once",
+      "actual": "after run 1: success, success, 2 rows, 2 emails, 0 alerts, requirement BROKEN (1 extra rows, 1 extra emails; all enquiries present: yes); slowest form reply 0.1 s",
+      "problems": [],
+      "pass": true,
+      "seconds": 1.111,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "success, success",
+          "rows": 2,
+          "emails": 2,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "1 extra rows, 1 extra emails; all enquiries present: yes"
+          },
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 2,
+              "emails": 2,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Duplicates",
+      "scenario": "Double click: the same form arrives twice at the same moment",
+      "version": "after",
+      "start": "website form (webhook)",
+      "expected": "must meet: the same enquiry is in the sheet once and sales is emailed once",
+      "actual": "after run 1: success, success, 1 rows, 1 emails, 0 alerts, requirement met (0 extra rows, 0 extra emails; all enquiries present: yes); slowest form reply 8.2 s",
+      "problems": [],
+      "pass": true,
+      "seconds": 9.22,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "success, success",
+          "rows": 1,
+          "emails": 1,
+          "alerts": 0,
+          "requirement": {
+            "met": true,
+            "detail": "0 extra rows, 0 extra emails; all enquiries present: yes"
+          },
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 1,
+              "emails": 1,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Nobody knows",
+      "scenario": "Someone renames the Phone column",
+      "version": "before",
+      "start": "website form (webhook)",
+      "expected": "must BREAK: an enquiry that cannot be handled marks the run as failed and alerts a person; execution \"success\"",
+      "actual": "after run 1: success, 0 rows, 0 emails, 0 alerts, requirement BROKEN (1 not handled, 0 alerts; run reported success)",
+      "problems": [],
+      "pass": true,
+      "seconds": 1.079,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "success",
+          "rows": 0,
+          "emails": 0,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "1 not handled, 0 alerts; run reported success"
+          },
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Nobody knows",
+      "scenario": "Someone renames the Phone column, and the first alert is refused too",
+      "version": "after",
+      "start": "website form (webhook)",
+      "expected": "must meet: an enquiry that cannot be handled marks the run as failed and alerts a person; execution \"error\"",
+      "actual": "after run 1: error, 0 rows, 0 emails, 1 alerts, requirement met (1 not handled, 1 alerts; run reported failure)",
+      "problems": [],
+      "pass": true,
+      "seconds": 55.384,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "error",
+          "rows": 0,
+          "emails": 0,
+          "alerts": 1,
+          "requirement": {
+            "met": true,
+            "detail": "1 not handled, 1 alerts; run reported failure"
+          },
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 0,
+              "emails": 0,
+              "alerts": 1,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Nobody knows",
+      "scenario": "Gmail keeps refusing emails to sales",
+      "version": "before",
+      "start": "website form (webhook)",
+      "expected": "must BREAK: an enquiry that cannot be handled marks the run as failed and alerts a person; the row is saved; execution \"success\"",
+      "actual": "after run 1: success, 1 rows, 0 emails, 0 alerts, requirement BROKEN (1 not handled, 0 alerts; run reported success)",
+      "problems": [],
+      "pass": true,
+      "seconds": 1.082,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "success",
+          "rows": 1,
+          "emails": 0,
+          "alerts": 0,
+          "requirement": {
+            "met": false,
+            "detail": "1 not handled, 0 alerts; run reported success"
+          },
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 1,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Nobody knows",
+      "scenario": "Gmail keeps refusing emails to sales",
+      "version": "after",
+      "start": "website form (webhook)",
+      "expected": "must meet: an enquiry that cannot be handled marks the run as failed and alerts a person; the row is saved; execution \"error\"",
+      "actual": "after run 1: error, 1 rows, 0 emails, 1 alerts, requirement met (1 not handled, 1 alerts; run reported failure)",
+      "problems": [],
+      "pass": true,
+      "seconds": 50.353,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "error",
+          "rows": 1,
+          "emails": 0,
+          "alerts": 1,
+          "requirement": {
+            "met": true,
+            "detail": "1 not handled, 1 alerts; run reported failure"
+          },
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 1,
+              "emails": 0,
+              "alerts": 1,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Known limits",
+      "scenario": "Gmail refuses everything, the alert included",
+      "version": "after",
+      "start": "website form (webhook)",
+      "expected": "the row is saved but nobody is emailed; the only sign is an execution marked as failed",
+      "actual": "after run 1: error, 1 rows, 0 emails, 0 alerts",
+      "problems": [],
+      "pass": true,
+      "seconds": 70.477,
+      "runs": [
+        {
+          "run": 1,
+          "reported": "error",
+          "rows": 1,
+          "emails": 0,
+          "alerts": 0,
+          "requirement": null,
+          "enquiries": [
+            {
+              "id": "Q-B2CA1457FF",
+              "name": "Ruth Adler",
+              "rows": 1,
+              "emails": 0,
+              "alerts": 0,
+              "ok": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -14,7 +14,7 @@ after has to survive the same accident.
 
 | What was run | Result |
 |---|---|
-| Automated suite, real n8n against the fake Google | **Not run yet.** [reports/acceptance.md](reports/acceptance.md) is a placeholder until the first run |
+| Automated suite, real n8n against the fake Google | Version before the repair behaves as described, faults included: [10 of 10](reports/acceptance.md) tests. Version after: [12 of 12](reports/acceptance.md) tests. n8n 3.7.6, 2026-12-31 |
 | Real Google, before: the sheet refuses one save | [11 of 12 saved; a $24,000 enquiry gone; run reports success](reports/real-google.md#before-the-repair) |
 | Real Google, before: Gmail refuses one draft | [12 rows, 11 drafts; sales never hears of a $21,000 enquiry; run reports success](reports/real-google.md#before-the-repair) |
 | Real Google, before: the row is stored but the reply is lost | [12 rows, 11 drafts; sales is not told; run reports success](reports/real-google.md#before-the-repair) |
@@ -60,7 +60,17 @@ flowchart TB
 ```
 
 <!-- media:start -->
-*No pictures yet.* The GitHub Actions run produces them; where they will go and how: [docs/media/README.md](docs/media/README.md).
+![Before the repair: the spreadsheet refuses one save, the run is green, the enquiry is gone](docs/media/recording-before.gif)
+
+[Full recording, before the repair (WebM)](docs/media/recording-before.webm)
+
+![After the repair: the same accident, the second try works and the enquiry is saved](docs/media/recording-after.gif)
+
+[Full recording, after the repair (WebM)](docs/media/recording-after.webm)
+
+![Workflow before the repair](docs/media/canvas-before.png)
+
+![Workflow after the repair](docs/media/canvas-after.png)
 <!-- media:end -->
 
 ## Run it
