@@ -1,0 +1,105 @@
+name: test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      commit_results:
+        description: Commit the generated report, screenshots and recordings to this branch
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Repository checks
+        run: python3 scripts/check_repo.py && python3 scripts/update_readme.py --check
+      - name: Contract tests of the fake Google (no n8n)
+        run: python3 -m unittest discover -s tests -v
+      - name: The judge rejects wrong outcomes (no n8n)
+        run: node --test tests/test_judge.mjs
+      - name: Compose files parse
+        run: |
+          docker compose config --quiet
+          docker compose -f docker-compose.yml -f compose.demo.yml --profile capture config --quiet
+
+  acceptance:
+    needs: static
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+      - name: Every acceptance test, real n8n from an empty start
+        env:
+          GIT_COMMIT: ${{ github.sha }}
+        run: docker compose run --rm acceptance
+      - name: Report on the run page
+        if: always()
+        run: cat reports/acceptance.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Logs of the fake on failure
+        if: failure()
+        run: docker compose logs --tail 100 fake-google
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: acceptance-report
+          path: |
+            reports/acceptance.md
+            reports/acceptance.json
+      - if: always()
+        run: docker compose down -v
+
+  capture:
+    needs: static
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Screenshots and recordings of both versions
+        run: docker compose -f docker-compose.yml -f compose.demo.yml run --rm --build capture
+      - name: n8n logs on failure
+        if: failure()
+        run: docker compose -f docker-compose.yml -f compose.demo.yml logs --tail 200 n8n
+      - uses: actions/upload-artifact@v7
+        with:
+          name: media
+          path: |
+            docs/media/*.png
+            docs/media/*.webm
+      - if: always()
+        run: docker compose -f docker-compose.yml -f compose.demo.yml --profile capture down -v
+
+  # Only when started by hand with the box ticked, and only if every test passed.
+  commit-results:
+    if: github.event_name == 'workflow_dispatch' && inputs.commit_results
+    needs: [acceptance, capture]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v7
+        with:
+          name: acceptance-report
+          path: reports
+      - uses: actions/download-artifact@v7
+        with:
+          name: media
+          path: docs/media
+      - run: |
+          python3 scripts/update_readme.py
+          python3 scripts/check_repo.py
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md reports docs/media
+          git diff --cached --quiet || git commit -m "Acceptance report and media from run ${{ github.run_id }}"
+          git push

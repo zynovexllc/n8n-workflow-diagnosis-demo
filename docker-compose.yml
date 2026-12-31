@@ -1,0 +1,68 @@
+# The whole acceptance suite, from nothing, with Docker only:
+#
+#     docker compose run --rm acceptance
+#
+# The report lands in reports/acceptance.md. Clean up with: docker compose down -v
+# To look at the workflows in the n8n editor instead, see compose.demo.yml.
+name: n8n-workflow-diagnosis-demo
+
+x-n8n-image: &n8n-image n8nio/n8n:3.7.6@sha256:159f0a34add1ebc16dfc788997f2c2d7efafc505527ce735564245520df7d7b4
+
+services:
+  fake-google:
+    image: python:3.13.18-slim-trixie@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
+    command: ["python", "-u", "/app/server.py"]
+    environment:
+      PYTHONDONTWRITEBYTECODE: "1"
+      CA_FILE: /ca/ca.pem
+    volumes:
+      - ./fake_google:/app:ro
+      - ca:/ca
+    networks:
+      google:
+        # n8n's own Google nodes call these names. Here they lead to the fake.
+        aliases:
+          - sheets.googleapis.com
+          - gmail.googleapis.com
+          - www.googleapis.com
+          - oauth2.googleapis.com
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8080/health')"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  acceptance:
+    image: *n8n-image
+    # Root only so that the report can be written into the checkout, whoever owns it.
+    user: "0:0"
+    entrypoint: ["tini", "--", "node", "/repo/tests/run.mjs"]
+    depends_on:
+      fake-google:
+        condition: service_healthy
+    environment:
+      N8N_USER_FOLDER: /tmp/n8n
+      NODE_EXTRA_CA_CERTS: /ca/ca.pem
+      # One execution at a time: the repaired workflow looks an enquiry up before it saves it, and two
+      # identical forms arriving together could otherwise both find nothing.
+      N8N_CONCURRENCY_PRODUCTION_LIMIT: "1"
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_TEMPLATES_ENABLED: "false"
+      GENERIC_TIMEZONE: UTC
+      N8N_IMAGE: *n8n-image
+      GIT_COMMIT: ${GIT_COMMIT:-}
+    volumes:
+      - ./tests:/repo/tests:ro
+      - ./workflows:/repo/workflows:ro
+      - ./reports:/repo/reports
+      - ca:/ca:ro
+    networks: [google]
+
+networks:
+  # No route to the internet: a call to the real Google cannot happen by accident.
+  google:
+    internal: true
+
+volumes:
+  ca:
